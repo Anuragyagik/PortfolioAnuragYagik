@@ -1,1 +1,0 @@
-Portfolio reviewed. Suggested enhancements: themes, admin customization, analytics, PWA, GitHub integrations.
